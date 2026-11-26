@@ -407,7 +407,7 @@
   const clean = s => (s||'').trim().slice(0,30);
   const hasNames = ['from','to','s','r'].some(k=>params.has(k));
   const FROM = clean(params.get('from')||params.get('s')) || 'Jay';
-  const TO   = clean(params.get('to')||params.get('r'))   || 'Yukta';
+  const TO   = clean(params.get('to')||params.get('r'))   || 'Yuki';
   const NICK = clean(params.get('nick')) || (hasNames ? '' : 'Nautanki');
   const PET  = clean(params.get('pet'))  || (hasNames ? TO : 'Baby Girl');
   document.title = 'For ' + TO + ' 🎂';
@@ -565,7 +565,7 @@
     `Somewhere along the way, you stopped being just someone I talk to. You became my favourite part of every day.`,
     `${NICK ? 'Your ' + NICK + ' moods' : 'Your little dramas'}, your laugh, the way you get excited over fries and katkati… I love every bit of it. 🍟`,
     `I love how comfortable we've become. How we can talk about anything, or sit in silence, and it still feels just right. 👫`,
-    `So today, I want to say it clearly: I love you, ${TO}. ❤️`,
+    `So today, I want to say it clearly: I love you, my ${TO}. ❤️`,
     `Not just on your birthday, not just on the good days. On the messy days, the quiet days, and every ordinary day in between.`,
     `I'm here. I'm staying. And I'll always be right by your side, holding your hand through whatever comes next. 🤝`,
     `I can't wait for all the birthdays still to come, and to be there for every single one of them. 🎈`,
